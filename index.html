@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ta-IN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raajam Jewellery | The Traditional Choice of Salem</title>
+    <meta name="description"
+        content="Raajam Jewellery - Traditional and modern gold, silver, and diamond ornaments. Excellence in Karuppur, Salem, Tamil Nadu. Best quality and trust.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo-container">
+            <img src="assets/logo.png" alt="Raajam Jewellery Logo">
+            <div class="brand-info">
+                <span class="brand-name">Raajam Jewellery</span>
+                <span class="brand-subtext tamil-text">ராஜம் ஜூவல்லரி</span>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1 class="brand-font">Heritage Elegance</h1>
+        <h2 class="tamil-text tamil-title">சேலத்தின் பாரம்பரியம், உங்களின் விருப்பம்</h2>
+        <p>Discover the finest collection of traditional and contemporary jewellery. Handcrafted for generations in the
+            heart of Salem.</p>
+        <button class="cta-button" onclick="window.location.href='#collections'">Explore Collections</button>
+    </section>
+
+    <!-- Gold Rate Section -->
+    <section class="rate-widget">
+        <div class="rate-item">
+            <div class="location-badge"
+                style="background: rgba(255,255,255,0.2); padding: 5px 10px; border-radius: 4px; font-size: 0.7rem; margin-right: 10px;">
+                CHENNAI LIVE</div>
+            <i class="fa-solid fa-coins"></i>
+            <div>
+                <div class="rate-label">Gold (24K) / 1gm</div>
+                <div class="rate-value" id="gold-rate-24k">₹16,320</div>
+            </div>
+        </div>
+        <div class="rate-item">
+            <i class="fa-solid fa-gem"></i>
+            <div>
+                <div class="rate-label">Gold (22K) / 1gm</div>
+                <div class="rate-value" id="gold-rate-22k">₹14,960</div>
+            </div>
+        </div>
+        <div class="rate-item">
+            <i class="fa-solid fa-coins" style="color: #e5e4e2;"></i>
+            <div>
+                <div class="rate-label">Silver / 1gm</div>
+                <div class="rate-value" id="silver-rate">₹290</div>
+            </div>
+        </div>
+    </section>
+    <div class="rate-timestamp"
+        style="text-align: center; font-size: 0.8rem; color: var(--primary-maroon); margin-top: 15px; opacity: 0.7; font-weight: 600;">
+        <i class="fa-solid fa-clock"></i>
+        Chennai Market Status: <span style="color: #27ae60;">● LIVE</span> | Last Updated: <span id="update-time">Mar 7,
+            2026, 10:00 AM</span>
+    </div>
+
+    <!-- Collections Grid -->
+    <section id="collections" class="collections">
+        <div class="section-header">
+            <h2 class="brand-font">Exquisite Collections</h2>
+            <p class="tamil-text">எங்களின் நேர்த்தியான தொகுப்புகள்</p>
+        </div>
+        <div class="collection-grid">
+            <!-- Rings -->
+            <div class="collection-card">
+                <img src="assets/rings.png" alt="Traditional Rings Collection">
+                <div class="collection-overlay">
+                    <h3 class="brand-font">Exquisite Rings</h3>
+                    <p class="tamil-text">நேர்த்தியான மோதிரங்கள்</p>
+                    <small>Small details, monumental impact. From daily wear to engagement.</small>
+                </div>
+            </div>
+
+            <!-- Bangles -->
+            <div class="collection-card">
+                <img src="assets/bangles.png" alt="Traditional Bangles Collection">
+                <div class="collection-overlay">
+                    <h3 class="brand-font">Traditional Bangles</h3>
+                    <p class="tamil-text">பாரம்பரிய வளையல்கள்</p>
+                    <small>Crafted for every hand, celebrating every occasion.</small>
+                </div>
+            </div>
+
+            <!-- Temple Jewellery -->
+            <div class="collection-card">
+                <img src="assets/collection-1.png" alt="Temple Jewellery Collection">
+                <div class="collection-overlay">
+                    <h3 class="brand-font">Temple Jewellery</h3>
+                    <p class="tamil-text">கோவில் நகைகள்</p>
+                    <small>Divine craftsmanship inspired by ancient traditions.</small>
+                </div>
+            </div>
+
+            <!-- Bridal -->
+            <div class="collection-card">
+                <img src="assets/hero.png" alt="Bridal Collection">
+                <div class="collection-overlay">
+                    <h3 class="brand-font">Bridal Elegance</h3>
+                    <p class="tamil-text">திருமணத் தொகுப்பு</p>
+                    <small>Make your special day more memorable with our sets.</small>
+                </div>
+            </div>
+
+            <!-- Chains -->
+            <div class="collection-card">
+                <img src="assets/chains.png" alt="Gold & Silver Chains">
+                <div class="collection-overlay">
+                    <h3 class="brand-font">Chains & Necklaces</h3>
+                    <p class="tamil-text">சங்கிலிகள் மற்றும் நெக்லஸ்</p>
+                    <small>Pure gold and silver chains for all ages.</small>
+                </div>
+            </div>
+
+            <!-- Silver -->
+            <div class="collection-card">
+                <img src="assets/collection-1.png" alt="Silver Ornaments" style="filter: brightness(0.6);">
+                <div class="collection-overlay">
+                    <h3 class="brand-font">Silver Ornaments</h3>
+                    <p class="tamil-text">வெள்ளி ஆபரணங்கள்</p>
+                    <small>High precision craftsmanship in pure silver.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-image">
+            <img src="assets/logo.png" alt="About Raajam Jewellery"
+                style="width: 100%; max-width: 400px; display: block; margin: auto;">
+        </div>
+        <div class="about-content">
+            <h2 class="brand-font">The Legacy of Karuppur</h2>
+            <h3 class="tamil-text" style="color: var(--accent-gold); margin-bottom: 20px;">கருப்பூர் மற்றும் சேலத்தின்
+                பெருமை</h3>
+            <p>Raajam Jewellery has been a cornerstone of trust and quality in Salem for decades. Located in the
+                historic town of Karuppur, we pride ourselves on delivering unmatched craftsmanship and the purest 916
+                BIS Hallmark gold.</p>
+            <p>Whether it's for a wedding, a religious occasion, or a daily ornament, our collection in Karuppur, Salem
+                is designed to cater to the traditional heart of Tamil Nadu while embracing modern elegance.</p>
+            <div class="location-tag">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Serving Karuppur, Salem, Tamil Nadu since 1980s.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Purity Section -->
+    <section class="trust-labels">
+        <div class="trust-card">
+            <div class="trust-icon">
+                <i class="fa-solid fa-certificate"></i>
+            </div>
+            <h4>916 BIS Hallmark</h4>
+            <p>100% Guaranteed Purity for all Gold Ornaments.</p>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">
+                <i class="fa-solid fa-gem"></i>
+            </div>
+            <h4>Certified Diamonds</h4>
+            <p>IGP & GIA Certified natural diamonds.</p>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h4>Ethically Sourced</h4>
+            <p>Pure silver and responsibly mined materials.</p>
+        </div>
+        <div class="trust-card">
+            <div class="trust-icon">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+            </div>
+            <h4>40+ Years Legacy</h4>
+            <p>The trusted name in Karuppur, Salem since 1980s.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3 class="brand-font">Raajam Jewellery</h3>
+                <p class="tamil-text">ராஜம் ஜூவல்லரி - சேலம்</p>
+                <p style="margin-top: 20px; opacity: 0.8;">Traditional craftsmanship with modern purity. We value your
+                    trust over everything.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Visit Us</h3>
+                <div class="address-line">
+                    <i class="fa-solid fa-store"></i>
+                    <div>
+                        123 Main Road, Karuppur,<br>
+                        Salem - 636012,<br>
+                        Tamil Nadu, India.
+                    </div>
+                </div>
+                <div class="address-line">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+91 94433 12345</span>
+                </div>
+                <div class="address-line">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>contact@raajamjewellery.com</span>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Our Journey</h3>
+                <div class="social-links" style="display: flex; gap: 20px; font-size: 1.5rem;">
+                    <a href="#" style="color: white;"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" style="color: white;"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" style="color: white;"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+                <p style="margin-top: 20px;" class="tamil-text">எங்களைப் பின்தொடரவும்</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Raajam Jewellery, Karuppur, Salem. All rights reserved. | Traditional Jewellery of Tamil Nadu.
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919443312345?text=Hello%20Raajam%20Jewellery,%20I%20have%20an%20inquiry%20from%20your%20website."
+        class="whatsapp-float" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>WhatsApp Inquiry / வாட்ஸ்அப் விசாரிப்பு</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

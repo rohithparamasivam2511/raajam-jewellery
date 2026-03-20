@@ -1,0 +1,492 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Tiro+Tamil&family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary-maroon: #630a10;
+    --accent-gold: #d4af37;
+    --gold-gradient: linear-gradient(45deg, #d4af37, #f7ef8a, #d4af37);
+    --bg-cream: #fffdf5;
+    --text-dark: #1a1a1a;
+    --overlay-dark: rgba(0, 0, 0, 0.6);
+    --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    --section-padding: 100px 5%;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-cream);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.brand-font {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1px;
+}
+
+.tamil-text {
+    font-family: 'Tiro Tamil', serif;
+    
+}
+
+/* Header & Navigation */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: rgba(255, 253, 245, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    border-bottom: 2px solid var(--accent-gold);
+    transition: 0.3s;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    height: 60px;
+}
+
+.brand-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-weight: 900;
+    font-size: 1.8rem;
+    color: var(--primary-maroon);
+}
+
+.brand-subtext {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent-gold);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--primary-maroon);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: 0.3s;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: var(--accent-gold);
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(var(--overlay-dark), var(--overlay-dark)), url('assets/hero.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 0 10%;
+}
+
+.hero h1 {
+    font-size: 4.5rem;
+    margin-bottom: 10px;
+    background: var(--gold-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: fadeInDown 1s ease-out;
+}
+
+.hero .tamil-title {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s ease-out 0.2s;
+    animation-fill-mode: both;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin-bottom: 30px;
+    font-weight: 300;
+    animation: fadeInUp 1s ease-out 0.4s;
+    animation-fill-mode: both;
+}
+
+.cta-button {
+    padding: 15px 40px;
+    background: var(--gold-gradient);
+    border: none;
+    border-radius: 5px;
+    
+    color: var(--primary-maroon);
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeInUp 1s ease-out 0.6s;
+    animation-fill-mode: both;
+}
+
+.cta-button:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+}
+
+/* Gold Rate Widget */
+.rate-widget {
+    background: var(--primary-maroon);
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    border-top: 3px solid var(--accent-gold);
+    border-bottom: 3px solid var(--accent-gold);
+}
+
+.rate-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.rate-item i {
+    color: var(--accent-gold);
+    font-size: 1.5rem;
+}
+
+.rate-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.rate-value {
+    font-size: 1.4rem;
+    
+    color: var(--accent-gold);
+}
+
+/* Collections */
+.collections {
+    padding: var(--section-padding);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-size: 3rem;
+    color: var(--primary-maroon);
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.section-header h2::after {
+    content: '';
+    position: absolute;
+    width: 60%;
+    height: 3px;
+    background: var(--accent-gold);
+    bottom: 0;
+    left: 20%;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.collection-card {
+    position: relative;
+    height: 400px;
+    overflow: hidden;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.collection-overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 30px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    transition: 0.3s;
+}
+
+.collection-card:hover img {
+    transform: scale(1.1);
+}
+
+.collection-card:hover .collection-overlay {
+    padding-bottom: 50px;
+}
+
+/* About Section */
+.about {
+    padding: var(--section-padding);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    background: #fff;
+}
+
+.about-content h2 {
+    font-size: 2.5rem;
+    color: var(--primary-maroon);
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+.location-tag {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--accent-gold);
+    
+    margin-top: 30px;
+}
+
+/* Contact Footer */
+footer {
+    background: var(--primary-maroon);
+    color: white;
+    padding: 80px 5% 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.footer-col h3 {
+    color: var(--accent-gold);
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+.address-line {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 15px;
+    font-size: 1.1rem;
+}
+
+.address-line i {
+    color: var(--accent-gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 40px;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .hero .tamil-title {
+        font-size: 1.8rem;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    /* Add hamburger later */
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .rate-widget {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+/* Trust Section */
+.trust-labels {
+    padding: 60px 5%;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.trust-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.trust-card:hover {
+    transform: translateY(-10px);
+}
+
+.trust-icon {
+    width: 70px;
+    height: 70px;
+    background: var(--bg-cream);
+    border: 2px solid var(--accent-gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    color: var(--primary-maroon);
+}
+
+.trust-card h4 {
+    font-size: 0.9rem;
+    color: var(--primary-maroon);
+    margin-bottom: 5px;
+    font-family: 'Cinzel', serif;
+}
+
+.trust-card p {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: #FFF;
+    border-radius: 50px;
+    text-align: center;
+    font-size: 16px;
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 10px 25px;
+    text-decoration: none;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.whatsapp-float:hover {
+    background-color: #128c7e;
+    transform: scale(1.05);
+    color: #fff;
+}
+
+.whatsapp-float i {
+    font-size: 24px;
+    margin-right: 12px;
+}
+
+@media (max-width: 768px) {
+    .trust-labels {
+        gap: 20px;
+    }
+
+    .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 15px;
+    }
+
+    .whatsapp-float span {
+        display: none;
+    }
+}
